@@ -575,3 +575,8 @@ button.btn { font: inherit; cursor: pointer; }
   :root:not([data-theme]) .lockup-light { display: none; }
   :root:not([data-theme]) .lockup-dark { display: block; }
 }
+.foot-docs { border-top: 1px solid var(--border); padding-top: 18px; margin-bottom: 24px; }
+.foot-docs h4 { margin: 0 0 12px; font-size: 15px; font-weight: 600; color: var(--text); }
+.foot-apps { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 20px 24px; }
+.foot-app h5 { margin: 0 0 8px; font-size: 14px; font-weight: 600; color: var(--muted); }
+.foot-app a { display: block; margin: 0 0 7px; font-size: 15px; }
