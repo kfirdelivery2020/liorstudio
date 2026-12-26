@@ -17,20 +17,20 @@
 - **CourierFinance** — https://github.com/kfirdelivery2020/courierfinance-privacy (מדיניות פרטיות קיימת)
 - **K Delivery**
 - **Alertly** — קוראת התראות מהמכשיר (NotificationListenerService), חייבת סעיף מפורש בפרטיות
-- **Piki** — בפיתוח, "בקרוב" בלבד
+- **Delivery City** — משחק (libGDX, חבילה `com.deliverycity.game`), בפיתוח, תחת "משחקים". מדיניות: https://github.com/kfirdelivery2020/deliverycity-privacy. ריפו הקוד: `CityCourier`
+- Piki הוסרה מהאתר (דצמבר 2026) עד שתחזור לפיתוח פעיל. הדפים והלוגואים בהיסטוריית git
 
 ## מבנה
 - כל דף קיים פעמיים: בעברית בשורש ובאנגלית ב-`en/` (אותו שם קובץ). שינוי בדף אחד דורש התאמה בשני.
 - `index.html` — דף בית: כותרת וכרטיסי האפליקציות
 - `about.html`, `contact.html` — אודות ויצירת קשר (פרטי בעל העסק ב-contact, לא בדף הבית)
-- `courierinfo.html`, `courierfinance.html`, `alertly.html`, `kdelivery.html` — דף מוצר לכל אפליקציה
+- `courierinfo.html`, `courierfinance.html`, `alertly.html`, `kdelivery.html`, `deliverycity.html` — דף מוצר לכל אפליקציה
 - `privacy.html`, `terms.html`, `*-privacy.html`, `courierfinance-delete-account.html` — מסמכים משפטיים
 - `assets/style.css` — כל העיצוב, משתני צבע בראש הקובץ. בכל שינוי בו מעלים את `?v=` בקישור ב-HTML (מטמון)
 - `assets/menu.js` — תפריט המבורגר, צל סרגל וכפתור שיתוף; `assets/theme.js` — מצב כהה; `assets/a11y.js` — תפריט נגישות עצמאי (בלי תוסף חיצוני)
 - `assets/shots.js` — צילומי מסך מ-`assets/screens/` ותמונת בעל העסק מ-`assets/about/maker.*` (מופיעים רק אם יש קבצים; `?shots=demo` מציג מסגרות לבדיקה)
 - `accessibility.html` — הצהרת נגישות. האתר לא מציב עוגיות (localStorage בלבד, מוסבר בדף הפרטיות), ולכן אין אנר עוגיות
-- `piki.html` — דף תצוגה של Piki, מוסתר (`noindex`, לא מקושר) עד שיוחלט לקשר אליו
-- לוגו: `assets/lockup-light.png` ו-`assets/lockup-dark.png` (לוגו מלא עם טקסט, PNG שקוף) בסרגל העליון של כל הדפים, מתחלפים לפי מצב בהיר/כהה ב-CSS. `assets/favicon.png`, `assets/apple-touch-icon.png` ו-`assets/og.png` נגזרים מאותו לוגו. לוגואים של Piki: `assets/logos/piki-*.png` (מאיקוני האפליקציות; Piki עדיין "בקרוב")
+- לוגו: `assets/lockup-light.png` ו-`assets/lockup-dark.png` (לוגו מלא עם טקסט, PNG שקוף) בסרגל העליון של כל הדפים, מתחלפים לפי מצב בהיר/כהה ב-CSS. `assets/favicon.png`, `assets/apple-touch-icon.png` ו-`assets/og.png` נגזרים מאותו לוגו.
 - `.nojekyll` — GitHub Pages מגיש כמו שהוא
 
 ## כללים

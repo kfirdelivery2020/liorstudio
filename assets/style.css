@@ -236,24 +236,8 @@ html[dir="rtl"] .card {
 /* K Delivery — סגול, צהוב וקורל */
 .app-kd { --g1: #3A1670; --g2: #6B2BC9; --glow: rgba(255, 203, 69, .6); --glow2: rgba(255, 107, 91, .55); --btn: #FFCB45; --btn-ink: #1B1430; --tag: #FF6B5B; }
 .app-kd .tag { color: #fff; }
-/* Piki — מנטה בהיר וכתום, כמו הממשק הבהיר של האפליקציה */
-.app-piki {
-  --btn: #0C8574; --btn-ink: #fff; --tag: #FF9640;
-  color: #0F2E29;
-  background:
-    radial-gradient(circle at 100% 0%, rgba(255, 150, 64, .35) 0, transparent 50%),
-    linear-gradient(135deg, #D8F1EB, #E9FAF6);
-}
-html[dir="rtl"] .app-piki {
-  background:
-    radial-gradient(circle at 0% 0%, rgba(255, 150, 64, .35) 0, transparent 50%),
-    linear-gradient(225deg, #D8F1EB, #E9FAF6);
-}
-.app-piki h3 { color: #0C8574; }
-.app-piki p { color: #4a6b65; }
-.app-piki .btn.off { background: rgba(12, 133, 116, .08); color: #0C8574; border-color: rgba(12, 133, 116, .5); }
-.app-piki:hover { box-shadow: 0 10px 26px rgba(255, 150, 64, .25); }
-
+/* Delivery City — כחול שמיים וכתום */
+.app-dc { --g1: #12306B; --g2: #1F6FD6; --glow: rgba(255, 138, 31, .55); --glow2: rgba(90, 190, 255, .4); --btn: #FF8A1F; --btn-ink: #1C1000; --tag: #FF8A1F; }
 /* לוגואים בכרטיסים: מסגרת לבנה אחידה, הלוגו יושב בתוכה */
 .card-head { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
 .card-head h3 { margin: 0; }
@@ -266,22 +250,6 @@ html[dir="rtl"] .app-piki {
 .app-kd .logo { overflow: hidden; }
 .app-kd .logo img { transform: scale(1.3); }
 
-/* Piki במצב כהה: מנטה כהה כמו הממשק הכהה של האפליקציה */
-:root[data-theme="dark"] .app-piki {
-  --btn: #38D3BA; --btn-ink: #04231E; --tag: #FFB067;
-  color: #E7F5F1;
-  background:
-    radial-gradient(circle at 100% 0%, rgba(255, 176, 103, .28) 0, transparent 50%),
-    linear-gradient(135deg, #12302B, #152623);
-}
-:root[data-theme="dark"][dir="rtl"] .app-piki, html[dir="rtl"][data-theme="dark"] .app-piki {
-  background:
-    radial-gradient(circle at 0% 0%, rgba(255, 176, 103, .28) 0, transparent 50%),
-    linear-gradient(225deg, #12302B, #152623);
-}
-:root[data-theme="dark"] .app-piki h3 { color: #38D3BA; }
-:root[data-theme="dark"] .app-piki p { color: #9BB6B0; }
-:root[data-theme="dark"] .app-piki .btn.off { background: rgba(56, 211, 186, .1); color: #8FEBDB; border-color: rgba(56, 211, 186, .5); }
 :root[data-theme="dark"] .card .logo, :root[data-theme="dark"] .hero-art .logo { box-shadow: 0 6px 16px rgba(0, 0, 0, .5); }
 
 /* כפתור החלפת מצב בהיר/כהה */
@@ -440,22 +408,6 @@ header.site .brand { position: absolute; left: 50%; top: 50%; transform: transla
 .phone { flex: none; width: 190px; scroll-snap-align: start; padding: 7px; border-radius: 28px; background: #121214; border: 2px solid #2c2c30; box-shadow: 0 10px 26px rgba(0, 0, 0, .25); }
 .phone img { display: block; width: 100%; aspect-ratio: 9 / 19.5; object-fit: cover; border-radius: 21px; background: #222; }
 
-/* ─── Piki: צבע עמוק יותר, מסגרת ברורה ─── */
-.app-piki {
-  border: 1px solid rgba(12, 133, 116, .38);
-  background:
-    radial-gradient(circle at 100% 0%, rgba(255, 150, 64, .38) 0, transparent 50%),
-    linear-gradient(135deg, #BCE7DD, #D9F4ED);
-}
-html[dir="rtl"] .app-piki {
-  background:
-    radial-gradient(circle at 0% 0%, rgba(255, 150, 64, .38) 0, transparent 50%),
-    linear-gradient(225deg, #BCE7DD, #D9F4ED);
-}
-.app-piki h3 { color: #08665A; }
-.app-piki p { color: #34554F; }
-:root[data-theme="dark"] .app-piki { border-color: rgba(56, 211, 186, .35); }
-
 /* ─── צל לסרגל בגלילה ─── */
 html.scrolled header.site { box-shadow: 0 4px 18px rgba(0, 0, 0, .08); }
 :root[data-theme="dark"].scrolled header.site { box-shadow: 0 4px 18px rgba(0, 0, 0, .5); }
@@ -492,16 +444,6 @@ footer.site a:hover { text-decoration: underline; }
 .card.mini b { font-size: 17px; }
 .card.mini .mini-text span { font-size: 14px; opacity: .92; }
 a.card.mini:hover { transform: translateY(-2px); }
-.card.mini.app-piki { color: #0F2E29; }
-.card.mini.app-piki b { color: #08665A; }
-.card.mini.app-piki .mini-text span { color: #34554F; }
-:root[data-theme="dark"] .card.mini.app-piki { color: #E7F5F1; }
-:root[data-theme="dark"] .card.mini.app-piki b { color: #38D3BA; }
-:root[data-theme="dark"] .card.mini.app-piki .mini-text span { color: #9BB6B0; }
-.app-piki.product-hero h1 { color: #08665A; }
-:root[data-theme="dark"] .app-piki.product-hero h1 { color: #38D3BA; }
-.app-piki.product-hero p { color: #34554F; }
-:root[data-theme="dark"] .app-piki.product-hero p { color: #9BB6B0; }
 
 /* ─── תקציר במסמכים משפטיים ─── */
 .summary { background: var(--surface); border: 1px solid var(--border); border-inline-start: 4px solid var(--primary); border-radius: 12px; padding: 14px 18px; margin: 18px 0; }
